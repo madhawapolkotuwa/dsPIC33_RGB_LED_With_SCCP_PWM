@@ -1,0 +1,78 @@
+{
+    "version": "1.9",
+    "configurations": [
+        {
+            "name": "default",
+            "id": "conf1",
+            "device": "dsPIC33CH512MP508",
+            "imagePath": "./out/dsPIC33_RGB_LED_With_PWM/default.elf",
+            "tool": "PICkit 5",
+            "packs": [
+                {
+                    "name": "dsPIC33CH-MP_DFP",
+                    "vendor": "Microchip",
+                    "version": "1.15.378"
+                }
+            ],
+            "fileSet": "default",
+            "toolchain": "default-XC16"
+        }
+    ],
+    "propertyGroups": [
+        {
+            "name": "default-XC16",
+            "type": "toolchain",
+            "provider": "microchip.toolchains:xc16@2.10",
+            "properties": {
+                "compiler.isolate-each-function": true,
+                "compiler.optimization-level": "-O1",
+                "compiler.place-data-into-section": true,
+                "linker.heap-size": "0",
+                "linker.remove-unused-sections": true,
+                "compiler++.isolate-each-function": true,
+                "compiler++.optimization-level": "-O1"
+            }
+        }
+    ],
+    "fileSets": [
+        {
+            "name": "default",
+            "files": [
+                {
+                    "include": "**/*",
+                    "exclude": "**/(_build|out|cmake|.vscode)/**/*"
+                },
+                "src/mcc/mcc_generated_files/system/dmt.h",
+                "src/mcc/mcc_generated_files/system/src/dmt_asm.s",
+                "src/mcc/mcc_generated_files/system/src/dmt.c",
+                "src/mcc/mcc_generated_files/system/src/reset.c",
+                "src/mcc/mcc_generated_files/system/reset.h",
+                "src/mcc/mcc_generated_files/system/reset_types.h",
+                "src/mcc/mcc_generated_files/system/clock.h",
+                "src/mcc/mcc_generated_files/system/src/clock.c",
+                "src/mcc/mcc_generated_files/system/src/config_bits.c",
+                "src/mcc/mcc_generated_files/system/system_types.h",
+                "src/mcc/main.c",
+                "src/mcc/mcc_generated_files/system/src/system.c",
+                "src/mcc/mcc_generated_files/system/system.h",
+                "src/mcc/mcc_generated_files/system/pins.h",
+                "src/mcc/mcc_generated_files/system/src/pins.c",
+                "src/mcc/mcc_generated_files/system/interrupt_types.h",
+                "src/mcc/mcc_generated_files/system/src/where_was_i.s",
+                "src/mcc/mcc_generated_files/system/src/interrupt.c",
+                "src/mcc/mcc_generated_files/system/traps.h",
+                "src/mcc/mcc_generated_files/system/interrupt.h",
+                "src/mcc/mcc_generated_files/system/src/traps.c",
+                "src/mcc/mcc_generated_files/system/watchdog.h",
+                "src/mcc/mcc_generated_files/pwm/pwm_interface.h",
+                "src/mcc/mcc_generated_files/pwm/pwm_types.h",
+                "src/mcc/mcc_generated_files/pwm/sccp1.h",
+                "src/mcc/mcc_generated_files/pwm/src/sccp1.c",
+                "src/mcc/mcc_generated_files/pwm/src/sccp2.c",
+                "src/mcc/mcc_generated_files/pwm/sccp2.h",
+                "src/mcc/mcc_generated_files/pwm/src/sccp3.c",
+                "src/mcc/mcc_generated_files/pwm/sccp3.h"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "configurations": [
+        {
+            "name": "MPLAB_X16",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Program Files/Microchip/xc16/v2.10/include",
+                "C:/Program Files/Microchip/xc16/v2.10/include/bits",
+                "C:/Program Files/Microchip/xc16/v2.10/support/generic/h",
+                "C:/Program Files/Microchip/xc16/v2.10/support/dsPIC33C/h",
+            ],
+            "defines": [
+                "_XC16",
+                "__XC16",
+                "__dsPIC33__",
+                "__dsPIC33CH512MP508__",
+                "__NEED_int16_t",
+                "__NEED_uint8_t",
+                "__NEED_uint16_t",
+                "__NEED_uint32_t",
+                "__NEED_int32_t",
+                "__NEED_int64_t",
+            ],
+            "compilerPath": "C:/Program Files/Microchip/xc16/v2.10/bin/xc16-gcc.exe",
+            "cStandard": "c11",
+            "intelliSenseMode": "gcc-arm"
+        }
+    ],
+    "version": 4
+}
